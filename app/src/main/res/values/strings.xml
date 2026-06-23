@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MedTracker</string>
+    <string name="medication_name">Medication</string>
+    <string name="dose_mg">Dose (mg)</string>
+    <string name="confirm">Start Tracking</string>
+    <string name="tracking_notification_channel">Medication Tracking</string>
+    <string name="session_complete">6-hour tracking complete</string>
+    <string name="session_complete_text">Tap to review your biometric data</string>
+    <string name="end_session">End Session</string>
+    <string name="end_session_confirm">Are you sure you want to end tracking early?</string>
+    <string name="cancel">Cancel</string>
+    <string name="remaining">remaining</string>
+    <string name="no_data">No data available</string>
+    <string name="heart_rate">Heart Rate</string>
+    <string name="spo2">SpO2</string>
+    <string name="eda">EDA</string>
+    <string name="skin_temp">Skin Temperature</string>
+    <string name="motion">Motion Intensity</string>
+    <string name="off_wrist">Watch removed — tracking paused</string>
+    <string name="off_wrist_text">Sensor readings paused. Timer still running.</string>
+    <string name="settings">Settings</string>
+    <string name="alert_thresholds">Alert Thresholds</string>
+    <string name="hr_high">HR high limit</string>
+    <string name="hr_low">HR low limit</string>
+    <string name="spo2_min">SpO2 min</string>
+    <string name="skin_temp_max">Skin temp max</string>
+    <string name="bpm">bpm</string>
+    <string name="percent">%</string>
+    <string name="celsius">°C</string>
+    <string name="microsiemens">µS</string>
+    <string name="min">Min</string>
+    <string name="max">Max</string>
+    <string name="avg">Avg</string>
+</resources>
